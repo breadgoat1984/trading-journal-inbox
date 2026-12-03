@@ -1,1 +1,1 @@
-{"id":"2026-12-03-open-1434","kind":"open","scheduled_utc":"2026-12-03T14:34:00Z","started_utc":"2026-12-03T14:35:17Z","status":"running","start_lag_s":77}
+{"id":"2026-12-03-open-1434","kind":"open","scheduled_utc":"2026-12-03T14:34:00Z","started_utc":"2026-12-03T14:35:17Z","status":"partial","start_lag_s":77,"ended_utc":"2026-12-03T14:36:33Z","rows":24,"run_s":76}
