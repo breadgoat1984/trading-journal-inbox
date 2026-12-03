@@ -1,0 +1,21 @@
+STORAGE: same repo and script as the other tasks (G = python3 /tmp/inbox/tools/ghdb.py). Never use the Trading Journal artifact or ArtifactData. Never place, draft or create orders or alerts. Facts only.
+
+PURPOSE: the cloud scans run without Chrome and leave float, shares outstanding, headline, prior-spike and SEC filing fields empty or carried. This task runs ON Sarantis's computer (it needs Claude in Chrome) and fills those fields for the day's scan names. It writes ONE doc per day to collection "enrich", from the LAST pass only.
+
+TIMING: starts 15:30 SAST (08:30 New York) and runs passes until about 16:20 SAST (08:20 New York is NOT the end; use SAST: stop after the pass that starts at or after 16:20 SAST, 14:20Z in winter). Run one pass, then wait (sleep in Bash, up to 9 minutes at a time) so passes start about 10 minutes apart: roughly 15:30, 15:40, 15:50, 16:00, 16:10, 16:20 SAST. Check the time with `date -u` before each pass.
+
+SETUP (once): load the Claude in Chrome tools with one ToolSearch call; tabs_context_mcp (createIfEmpty true); open one tab on finviz.com and one on www.sec.gov. If Chrome cannot be reached after two attempts: run `G runlog start enrich-<date>`, then `G runlog end enrich-<date> failed --error "Chrome unreachable"`, send Sarantis one SendUserMessage saying so, and stop. If today is a US market holiday, stop silently after the runlog line (ok).
+Run `G runlog start enrich-YYYY-MM-DD` (New York date) as the first action after setup, and `G runlog end enrich-YYYY-MM-DD ok --rows N` (or partial) at the very end.
+
+EACH PASS (drafts only; NOTHING is pushed before the last pass):
+1. git -C /tmp/inbox pull -q. Read today's scans docs (`G list scans --prefix <YYYY-MM-DD> > /tmp/journal/scans.jsonl`; filter in python3). Build the ticker set: every row ticker (t) in every kind (premarket, unusualvol, open, ...). Foreign names included.
+2. For each ticker not yet in /tmp/enrich/cache.json, or whose headline is older than 25 minutes: fetch from Finviz (javascript on the finviz.com tab, DOMParser, sequential, about 350 ms apart in a background loop on window, poll; output truncates near 1,000 characters and blocks '=' and '?', so strip those and read back in chunks):
+   - '/quote.ashx?t=TICKER&p=d': snapshot cells 'Shs Float' -> fl (millions), 'Shs Outstand' -> so (millions), 'Short Float' -> sf_pct if shown; latest row of '#news-table' -> hl and hlAt_utc (Finviz shows US Eastern; resolve 'Today' to the New York date; convert to UTC ISO). Never 0 for unknown, use null and a flNote ('Finviz float blank').
+   - '/api/quote.ashx?instrument=stock&ticker=TICKER&timeframe=d&type=new': prior spikes ps and psd in the 30 trading days before today (spike day = high >= 1.30 x previous close on volume >= 3x the previous 20-day average; consecutive days = one spike); psd is one string, dates joined by '; ', '' when ps is 0.
+   - SEC EDGAR on the sec.gov tab: '/files/company_tickers.json' to map ticker -> CIK, then 'https://data.sec.gov/submissions/CIK' + 10-digit CIK + '.json' about 150 ms apart: filings in the last 30 calendar days as compact text f30 (<= 200 chars, dates included) and categories f30c using exactly: financing, offering, reverse split, Nasdaq notice, 13D, 13G, insider buy, 6-K, other. No CIK -> f30 'not on EDGAR', f30c [].
+   Save results into /tmp/enrich/cache.json (persist across passes within this run). Also save the pass result as a draft file /tmp/enrich/draft-<HHMM>.json (not pushed).
+3. Do NOT call G put in passes 1..n-1.
+
+LAST PASS (the one that starts at or after 16:20 SAST, or the final one reached if time runs out by 16:35 SAST): refresh as above, then write ONE doc and push it:
+   doc id = YYYY-MM-DD-enrich (New York date). Fields: date, kind 'enrich', ts_utc, passes (number of passes run), src 'Finviz quote pages + SEC EDGAR via Claude in Chrome', rows = {TICKER: {fl, so, flNote, sf_pct, ps, psd, f30, f30c, hl, hlAt_utc, scans: [list of scans doc ids the ticker appeared in]}}, missing = tickers that could not be fetched. Build it with python3 into /tmp/journal/enrich.json, then `G put enrich <doc id> < /tmp/journal/enrich.json`. Rows lean (hl <= 150 chars). Never invent values.
+Close the two tabs. Send one SendUserMessage: 'Enrichment YYYY-MM-DD done: N tickers, M missing' and nothing else.
