@@ -1,1 +1,1 @@
-{"id":"enrich-2026-12-04","started_utc":"2026-12-04T13:36:13Z","status":"running"}
+{"id":"enrich-2026-12-04","started_utc":"2026-12-04T13:36:13Z","status":"partial","ended_utc":"2026-12-04T14:21:15Z","rows":18,"error":"Chrome disconnected before final pass; 18 of 36 tickers fetched","run_s":2702}
