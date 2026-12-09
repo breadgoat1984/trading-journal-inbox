@@ -1,1 +1,1 @@
-{"id":"2026-12-09-premarket-1400","kind":"premarket","scheduled_utc":"2026-12-09T14:00:00Z","started_utc":"2026-12-09T14:01:36Z","status":"running","start_lag_s":96}
+{"id":"2026-12-09-premarket-1400","kind":"premarket","scheduled_utc":"2026-12-09T14:00:00Z","started_utc":"2026-12-09T14:01:36Z","status":"partial","start_lag_s":96,"ended_utc":"2026-12-09T14:03:59Z","rows":14,"run_s":143}
