@@ -1,0 +1,1 @@
+{"date":"2026-12-14","kind":"mid","ts_utc":"2026-12-14T15:02:14Z","scheduled_utc":"2026-12-14T15:00:00Z","late":true,"rebuilt":false,"screenRun":false,"src":"IBKR only (unavailable)","method":"Claude in Chrome and IBKR tools not available in this scheduled cloud run; Finviz screens not run, no rows. Prices are as of ts_utc, not scheduled_utc.","rows":[]}
