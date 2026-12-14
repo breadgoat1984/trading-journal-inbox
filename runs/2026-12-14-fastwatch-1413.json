@@ -1,1 +1,1 @@
-{"id":"2026-12-14-fastwatch-1413","kind":"fastwatch","scheduled_utc":"2026-12-14T14:13:00Z","started_utc":"2026-12-14T14:14:07Z","status":"running","start_lag_s":67}
+{"id":"2026-12-14-fastwatch-1413","kind":"fastwatch","scheduled_utc":"2026-12-14T14:13:00Z","started_utc":"2026-12-14T14:14:07Z","status":"failed","start_lag_s":67,"ended_utc":"2026-12-14T14:14:14Z","error":"IBKR tools (preview_screener, price snapshot/history, positions) not available in this session; connector sign-in invalid","run_s":7}
