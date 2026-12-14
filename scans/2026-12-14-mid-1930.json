@@ -1,0 +1,1 @@
+{"date":"2026-12-14","kind":"mid","ts_utc":"2026-12-14T19:31:56Z","scheduled_utc":"2026-12-14T19:30:00Z","late":false,"rebuilt":false,"screenRun":false,"src":"none (no Chrome, no IBKR tools in this session)","method":"Finviz screens not run: Claude in Chrome and IBKR tools were not available in this scheduled cloud run; no rows captured. Screener needs Chrome.","rows":[]}
