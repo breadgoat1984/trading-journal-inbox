@@ -1,1 +1,1 @@
-{"id":"enrich-2026-12-15","started_utc":"2026-12-15T20:49:28Z","status":"running"}
+{"id":"enrich-2026-12-15","started_utc":"2026-12-15T20:49:28Z","status":"partial","ended_utc":"2026-12-15T20:49:42Z","rows":0,"error":"Fired 20:48Z, 7h after window; all 18 scans docs today have empty rows, so no tickers to enrich. No enrich doc written.","run_s":14}
