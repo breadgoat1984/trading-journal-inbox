@@ -1,1 +1,1 @@
-{"id":"2026-12-15-unusualvol-1400","kind":"unusualvol","scheduled_utc":"2026-12-15T14:00:00Z","started_utc":"2026-12-15T14:01:49Z","status":"running","start_lag_s":109}
+{"id":"2026-12-15-unusualvol-1400","kind":"unusualvol","scheduled_utc":"2026-12-15T14:00:00Z","started_utc":"2026-12-15T14:01:49Z","status":"failed","start_lag_s":109,"ended_utc":"2026-12-15T14:01:58Z","error":"no Chrome/IBKR tools; empty doc written","run_s":9}
