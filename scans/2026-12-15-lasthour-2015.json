@@ -1,0 +1,1 @@
+{"date":"2026-12-15","kind":"lasthour","ts_utc":"2026-12-15T20:17:00Z","scheduled_utc":"2026-12-15T20:15:00Z","late":false,"rebuilt":false,"screenRun":false,"src":"IBKR only (unavailable)","method":"Claude in Chrome and IBKR tools were not available in this scheduled session, so no Finviz screens or IBKR data were read; rows empty.","rows":[]}
