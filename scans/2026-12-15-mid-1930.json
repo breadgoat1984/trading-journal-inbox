@@ -1,0 +1,1 @@
+{"date":"2026-12-15","kind":"mid","ts_utc":"2026-12-15T19:32:10Z","scheduled_utc":"2026-12-15T19:30:00Z","late":false,"rebuilt":false,"screenRun":false,"src":"none (Chrome and IBKR tools not available in this cloud run)","method":"Finviz screens, EDGAR and IBKR could not be reached: no Claude in Chrome or IBKR tools in this run; rows empty, nothing reused or invented","rows":[]}
