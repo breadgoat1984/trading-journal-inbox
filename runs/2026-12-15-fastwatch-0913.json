@@ -1,1 +1,1 @@
-{"id":"2026-12-15-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-15T09:13:00Z","started_utc":"2026-12-15T14:13:59Z","status":"running","start_lag_s":18059}
+{"id":"2026-12-15-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-15T09:13:00Z","started_utc":"2026-12-15T14:13:59Z","status":"failed","start_lag_s":18059,"ended_utc":"2026-12-15T14:14:16Z","error":"IBKR tools unavailable in cloud run; today's premarket/unusualvol scans have 0 rows","run_s":17}
