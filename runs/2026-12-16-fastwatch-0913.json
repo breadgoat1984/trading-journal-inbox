@@ -1,1 +1,1 @@
-{"id":"2026-12-16-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-16T09:13:00Z","started_utc":"2026-12-16T14:13:56Z","status":"running","start_lag_s":18056}
+{"id":"2026-12-16-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-16T09:13:00Z","started_utc":"2026-12-16T14:13:56Z","status":"failed","start_lag_s":18056,"ended_utc":"2026-12-16T14:14:03Z","error":"IBKR tools (screener, snapshot, history, positions) not available in cloud session; connector needs reconnecting","run_s":7}
