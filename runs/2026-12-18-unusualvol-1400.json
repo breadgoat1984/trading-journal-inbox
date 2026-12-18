@@ -1,1 +1,1 @@
-{"id":"2026-12-18-unusualvol-1400","kind":"unusualvol","scheduled_utc":"2026-12-18T14:00:00Z","started_utc":"2026-12-18T14:02:03Z","status":"running","start_lag_s":123}
+{"id":"2026-12-18-unusualvol-1400","kind":"unusualvol","scheduled_utc":"2026-12-18T14:00:00Z","started_utc":"2026-12-18T14:02:03Z","status":"partial","start_lag_s":123,"ended_utc":"2026-12-18T14:06:21Z","rows":0,"run_s":258}
