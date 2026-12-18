@@ -1,0 +1,1 @@
+{"date":"2026-12-18","kind":"unusualvol","ts_utc":"2026-12-18T14:06:00Z","scheduled_utc":"2026-12-18T14:00:00Z","late":false,"rebuilt":false,"screenRun":false,"src":"IBKR only","method":"No Chrome this run and IBKR screener capabilities call failed: Finviz unusual-volume screen not run; rows empty","rows":[]}
