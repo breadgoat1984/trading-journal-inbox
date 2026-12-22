@@ -1,1 +1,1 @@
-{"id":"2026-12-22-lasthour-2015","kind":"lasthour","scheduled_utc":"2026-12-22T20:15:00Z","started_utc":"2026-12-22T20:15:46Z","status":"running","start_lag_s":46}
+{"id":"2026-12-22-lasthour-2015","kind":"lasthour","scheduled_utc":"2026-12-22T20:15:00Z","started_utc":"2026-12-22T20:15:46Z","status":"partial","start_lag_s":46,"ended_utc":"2026-12-22T20:16:35Z","rows":22,"run_s":49}
