@@ -1,0 +1,1 @@
+{"date":"2026-12-29","kind":"mid","ts_utc":"2026-12-29T15:01:54Z","scheduled_utc":"2026-12-29T15:00:00Z","late":false,"rebuilt":false,"screenRun":false,"src":"IBKR only (unavailable)","method":"Claude in Chrome tools not present and IBKR MCP server failed to connect (503); no Finviz, EDGAR or IBKR data read, rows empty.","rows":[],"stale":false}
