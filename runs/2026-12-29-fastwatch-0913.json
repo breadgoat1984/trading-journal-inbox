@@ -1,1 +1,1 @@
-{"id":"2026-12-29-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-29T09:13:00Z","started_utc":"2026-12-29T14:14:01Z","status":"running","start_lag_s":18061}
+{"id":"2026-12-29-fastwatch-0913","kind":"fastwatch","scheduled_utc":"2026-12-29T09:13:00Z","started_utc":"2026-12-29T14:14:01Z","status":"failed","start_lag_s":18061,"ended_utc":"2026-12-29T14:36:50Z","error":"IBKR data service Service Unavailable from 09:35 NY; no 5-min levels","run_s":1369}
