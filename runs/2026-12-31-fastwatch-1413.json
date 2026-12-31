@@ -1,1 +1,1 @@
-{"id":"2026-12-31-fastwatch-1413","kind":"fastwatch","scheduled_utc":"2026-12-31T14:13:00Z","started_utc":"2026-12-31T14:13:54Z","status":"running","start_lag_s":54}
+{"id":"2026-12-31-fastwatch-1413","kind":"fastwatch","scheduled_utc":"2026-12-31T14:13:00Z","started_utc":"2026-12-31T14:13:54Z","status":"ok","start_lag_s":54,"ended_utc":"2026-12-31T14:35:59Z","rows":7,"run_s":1325}
