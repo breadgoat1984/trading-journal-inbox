@@ -1,1 +1,1 @@
-{"id":"2026-12-31-mid-1900","kind":"mid","scheduled_utc":"2026-12-31T19:00:00Z","started_utc":"2026-12-31T19:01:49Z","status":"running","start_lag_s":109}
+{"id":"2026-12-31-mid-1900","kind":"mid","scheduled_utc":"2026-12-31T19:00:00Z","started_utc":"2026-12-31T19:01:49Z","status":"partial","start_lag_s":109,"ended_utc":"2026-12-31T19:02:30Z","rows":27,"run_s":41}
