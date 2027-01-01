@@ -1,1 +1,1 @@
-{"id":"2027-01-01-open-1434","kind":"open","scheduled_utc":"2027-01-01T14:34:00Z","started_utc":"2027-01-01T14:34:48Z","status":"running","start_lag_s":48}
+{"id":"2027-01-01-open-1434","kind":"open","scheduled_utc":"2027-01-01T14:34:00Z","started_utc":"2027-01-01T14:34:48Z","status":"ok","start_lag_s":48,"ended_utc":"2027-01-01T14:34:57Z","rows":0,"run_s":9}
